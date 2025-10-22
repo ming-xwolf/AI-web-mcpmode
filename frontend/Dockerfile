@@ -6,7 +6,7 @@ WORKDIR /usr/share/nginx/html
 RUN rm -rf ./*
 
 # Copy frontend static files
-COPY frontend/ /usr/share/nginx/html/
+COPY . /usr/share/nginx/html/
 
 EXPOSE 80
 
